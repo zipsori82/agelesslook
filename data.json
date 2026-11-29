@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-29T00:38:05.128Z",
+  "updatedAt": "2026-11-29T01:53:53.560Z",
   "videos": [
+    {
+      "id": "20261129-nalgae014",
+      "projectLookNo": 14,
+      "videoId": "3lwM0J2cA_I",
+      "title": "옷잘입는 멋진 중년 블랙 가죽자켓 코디",
+      "date": "2026-11-30",
+      "publishAt": "2026-11-30T06:00:00Z",
+      "privacy": "private",
+      "upcoming": true,
+      "thumb": "thumbs/3lwM0J2cA_I.jpg",
+      "products": [
+        {
+          "name": "여성 가죽 자켓 가을 겨울 패션 숏 가죽잠바 코트 라이더자켓 노마레자켓 간절기 점퍼 빅사이즈",
+          "short": "가죽자켓",
+          "link": "https://link.coupang.com/a/h29iW4v25c",
+          "sub": null,
+          "soldout": false
+        }
+      ],
+      "lookNo": "014",
+      "issueNo": 8,
+      "issueStart": 1795964400000,
+      "issueLabel": "11/30~12/6"
+    },
     {
       "id": "20261021-6adf33e0",
       "projectLookNo": 10,
