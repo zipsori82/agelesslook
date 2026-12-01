@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:14:17.706Z",
+  "updatedAt": "2026-12-01T03:30:13.464Z",
   "videos": [
     {
       "id": "20261129-nalgae014",
@@ -9,7 +9,7 @@
       "date": "2026-11-30",
       "publishAt": "2026-11-30T06:00:00Z",
       "privacy": "private",
-      "upcoming": true,
+      "upcoming": false,
       "thumb": "thumbs/3lwM0J2cA_I.jpg",
       "products": [
         {
