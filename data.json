@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-04T05:35:00.000Z",
+ "updatedAt": "2026-12-04T06:06:17.000Z",
  "videos": [
   {
    "id": "20261204-nalgae016",
    "projectLookNo": 16,
-   "videoId": null,
+   "videoId": "TTgy1skcvwQ",
    "title": "서울에서 입은 겨울 하프코트 니트 코디",
    "date": "2026-12-04",
-   "publishAt": null,
-   "privacy": "private",
-   "upcoming": true,
+   "publishAt": "2026-12-04T15:00:00+09:00",
+   "privacy": "public",
+   "upcoming": false,
    "thumb": "img/look-016.jpg",
    "products": [
     {
