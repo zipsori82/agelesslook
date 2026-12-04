@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-03T03:55:04.982Z",
+  "updatedAt": "2026-12-04T01:10:00.000Z",
   "videos": [
+    {
+      "id": "20261204-nalgae015",
+      "projectLookNo": 15,
+      "videoId": null,
+      "title": "서울에서 입은 겨울 무스탕 코듀로이 코디",
+      "date": "2026-12-04",
+      "publishAt": null,
+      "privacy": "private",
+      "upcoming": true,
+      "thumb": "img/look-015.jpg",
+      "products": [
+        {
+          "name": "루어스룸 달링 투웨이 리버시블 양면 양털 안감 뽀글이 퍼 카라 자켓",
+          "short": "무스탕",
+          "link": "https://link.coupang.com/a/jbR3zMjyj6",
+          "sub": null,
+          "soldout": false
+        },
+        {
+          "name": "앤더데이 여성용 (기모) 포근하게 멋내기 골덴 스판 와이드팬츠 (숏/롱)",
+          "short": "골덴 와이드팬츠",
+          "link": "https://link.coupang.com/a/jbRSOx1GMe",
+          "sub": null,
+          "soldout": false
+        },
+        {
+          "name": "[오늘출발] 엘텍몰 여성 목폴라티 여성 기모 터틀넥",
+          "short": "기모 터틀넥",
+          "link": "https://link.coupang.com/a/jbVp8muTZs",
+          "sub": null,
+          "soldout": false
+        },
+        {
+          "name": "안녕릴리 여성 스웨이드 스퀘어 기모 앵클 부츠",
+          "short": "스웨이드 앵클부츠",
+          "link": "https://link.coupang.com/a/jbVunmOCvA",
+          "sub": null,
+          "soldout": false
+        },
+        {
+          "name": "소울린느 빈티지 소프트 가죽 숄더백",
+          "short": "가죽 숄더백",
+          "link": "https://link.coupang.com/a/jbWUj9ZRhk",
+          "sub": null,
+          "soldout": false
+        },
+        {
+          "name": "리얼가죽 컴팩트 스퀘어 숄더 토트백",
+          "short": "사각 컴팩트백",
+          "link": "https://link.coupang.com/a/jbWWmVDlIq",
+          "sub": null,
+          "soldout": false
+        },
+        {
+          "name": "이로 4컬러 얼굴작아보이는 롱 비니 여성 겨울 니트 루즈핏",
+          "short": "골지 롱비니",
+          "link": "https://link.coupang.com/a/jbWXsiwKJM",
+          "sub": null,
+          "soldout": false
+        }
+      ],
+      "lookNo": "015",
+      "issueNo": 8,
+      "issueStart": 1795964400000,
+      "issueLabel": "11/30~12/6"
+    },
     {
       "id": "20261129-nalgae014",
       "projectLookNo": 14,
